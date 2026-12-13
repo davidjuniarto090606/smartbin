@@ -1,0 +1,21 @@
+# SMARTBIN IoT - Apache security rules
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Blokir akses langsung ke file/folder internal
+    RewriteRule ^(config|includes|database|storage|docs)(/|$) - [F,L]
+    RewriteRule ^(\.env|\.env\..*|composer\.(json|lock)|platformio\.ini)$ - [F,L]
+    RewriteRule ^\.(git|idea|vscode)(/|$) - [F,L]
+</IfModule>
+
+<FilesMatch "(^\.env.*|\.sql$|\.md$|\.ini$|\.log$|composer\.(json|lock))$">
+    Require all denied
+</FilesMatch>
+
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
