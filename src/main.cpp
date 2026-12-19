@@ -8,12 +8,12 @@
 // ============================================================
 //  KONFIGURASI UTAMA - SESUAIKAN SEBELUM UPLOAD
 // ============================================================
-#define WIFI_SSID        "GANTI_NAMA_WIFI"
-#define WIFI_PASSWORD    "GANTI_PASSWORD_WIFI"
+#define WIFI_SSID        "PANSUR BATU"
+#define WIFI_PASSWORD    "RAJANABOLON"
 
 // Contoh: http://192.168.1.10/smart_bin (tanpa garis miring di akhir)
 // Jika memakai PHP built-in server: http://192.168.1.10:8099
-#define SERVER_BASE_URL  "http://192.168.1.10/smart_bin"
+#define SERVER_BASE_URL  "http://192.168.1.9/smart_bin"
 
 // Samakan dengan system_settings.api_key di halaman Settings website.
 #define API_KEY          "sb_dev_7f3c9a1e5b2d4068"
